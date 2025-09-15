@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acceso 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>🌹 Bienvenida mi amor🌹</h2>
+    <p>Ingresa nuestro PIN secreto</p>
+    <input type="password" id="pin" placeholder="Escribe tu PIN">
+    <button onclick="verificarPIN()">Entrar</button>
+    <p id="error" style="color:red; display:none;">PIN incorrecto ❌</p>
+  </div>
+
+  <script>
+    function verificarPIN() {
+      const pinCorrecto = "1997"; // 🔑 Cambia este número al PIN que quieras
+      const pinIngresado = document.getElementById("pin").value;
+
+      if (pinIngresado === pinCorrecto) {
+        window.location.href = "index.html"; // 🔗 Redirige a la página principal
+      } else {
+        document.getElementById("error").style.display = "block";
+      }
+    }
+  </script>
+</body>
+</html>

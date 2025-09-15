@@ -1,0 +1,140 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ffe4e1, #fff0f5);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+/*LOGIN*/
+.login-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  width: 300px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 10px;
+  color: #ff1493;
+}
+
+.login-container input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  background: #ad1260;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: #ff1493;
+}
+
+/*PAGINA PRINCIPAL*/
+header {
+ background: url("foto3.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 60px 20px;
+  color: white;
+  border-bottom: 3px solid #ff69b4;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* para que se lea mejor el texto */
+}
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 105, 180, 0.3); /* rosa semitransparente */
+  z-index: 0;
+}
+
+header h1, header p {
+  position: relative;
+  z-index: 1;
+}
+header {
+  position: relative;
+}
+
+
+h1 {
+  font-size: 2.5em;
+}
+
+section {
+  padding: 30px;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 800px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.imagenes {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.imagenes img {
+  width: 200px;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.imagenes img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: #7e333e;
+  color: white;
+}
+
+#abrirCuestionario {
+  background: #ff69b4;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#abrirCuestionario:hover {
+  background: #ff1493;
+}
+
+#cuestionario {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+#cuestionario p {
+  font-weight: bold;
+  color: #ff1493;
+}
